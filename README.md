@@ -1,4 +1,4 @@
-#,Hi, I'm Abdur Rauf 👋
+# Hi, I'm Abdur Rauf 👋
 
 🎓 BS Artificial Intelligence Student
 
